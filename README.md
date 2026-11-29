@@ -1,2 +1,64 @@
-# moko-tv-releases
-Moko TV : lecteur IPTV pour Fire TV (versions publiées et guide d'installation)
+# Moko TV : installation sur Fire TV
+
+Moko TV est un lecteur IPTV (abonnement « Xtream ») pour Fire TV : films, séries et chaînes en direct, avec reprise de lecture, « Ma liste » et notes.
+
+**Ce qu'il te faut :**
+- une Fire TV (Stick, Stick 4K, Cube…) ;
+- tes identifiants IPTV, donnés par ton fournisseur : **adresse du serveur** (exemple : `http://exemple.com:8080`), **nom d'utilisateur** et **mot de passe**.
+
+L'appli ne contient aucun compte : chacun met le sien.
+
+---
+
+## 1. Autoriser l'installation (une seule fois)
+
+1. Sur la Fire TV : **Paramètres ▸ Ma Fire TV**.
+2. Si tu ne vois pas **Options pour les développeurs** : va dans **À propos**, puis appuie **7 fois** sur le nom de ta Fire TV (le 1er élément) jusqu'au message « Vous êtes maintenant développeur ». Reviens en arrière.
+
+## 2. Installer « Downloader »
+
+Sur l'accueil de la Fire TV : **Rechercher**, tape **Downloader**, puis installe l'appli (icône orange).
+
+Retourne dans **Paramètres ▸ Ma Fire TV ▸ Options pour les développeurs** :
+- Fire TV récente : **Installer des applis inconnues ▸ Downloader ▸ Activé** ;
+- Fire TV plus ancienne : **Applis de sources inconnues ▸ Activé**.
+
+## 3. Installer Moko TV
+
+1. Ouvre **Downloader**. Dans le champ d'adresse, tape :
+
+   ```
+   https://github.com/Lululebgdlanight/moko-tv-releases/releases/latest/download/moko-tv.apk
+   ```
+
+2. **Go**, puis **Installer**. À la fin, Downloader propose de supprimer le fichier : choisis **Supprimer** pour libérer de la place.
+
+## 4. Première ouverture
+
+1. Ouvre **Moko TV**, depuis « Vos applis » (tu peux la déplacer sur l'accueil).
+2. Écran de connexion : entre ton serveur, ton nom d'utilisateur et ton mot de passe, puis valide.
+3. Le catalogue se charge **en arrière-plan** (quelques minutes la première fois, voir le bandeau en bas à droite). Tu peux déjà naviguer pendant ce temps.
+
+---
+
+## Mises à jour
+
+Elles sont **automatiques** : quand une nouvelle version sort, Moko TV la télécharge discrètement, puis l'accueil affiche **« Mise à jour disponible »**.
+- **Installer** : la mise à jour s'installe en quelques secondes. Ta liste, tes favoris, tes reprises et ta connexion sont conservés.
+- **Plus tard** : elle te sera reproposée le lendemain.
+
+**La toute première fois** (sur les Fire TV récentes), l'appli ouvre un écran d'autorisation : active **Moko TV**, reviens en arrière, puis choisis à nouveau **Installer**.
+
+Tu n'as jamais besoin de réinstaller depuis Downloader.
+
+---
+
+## En cas de souci
+
+| Problème | Solution |
+|---|---|
+| « Identifiants refusés » | Vérifie le serveur (avec `http://` et le port), l'utilisateur et le mot de passe. Ce sont ceux de ton fournisseur IPTV. |
+| Catalogue vide | Attends la fin du chargement (bandeau en bas à droite), ou appuie sur **↻** en haut à droite. |
+| Downloader refuse d'installer | Refais l'étape 2 (autorisation de Downloader). |
+| « Application non installée » lors d'une mise à jour | Préviens-moi : ne désinstalle pas l'appli, sinon ta liste est perdue. |
+| Une vidéo ne se lance pas | Essaie une autre version (qualité) sur la fiche : certaines sources du fournisseur sont parfois hors service. |
