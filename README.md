@@ -25,13 +25,14 @@ Retourne dans **Paramètres ▸ Ma Fire TV ▸ Options pour les développeurs** 
 
 ## 3. Installer Moko TV
 
-1. Ouvre **Downloader**. Dans le champ d'adresse, tape :
+1. Ouvre **Downloader**, clique dans le champ en haut et tape le code :
 
-   ```
-   https://github.com/Lululebgdlanight/moko-tv-releases/releases/latest/download/moko-tv.apk
-   ```
+   ## 1619458
 
-2. **Go**, puis **Installer**. À la fin, Downloader propose de supprimer le fichier : choisis **Supprimer** pour libérer de la place.
+2. **Go** : le téléchargement démarre tout seul, puis **Installer**.
+3. À la fin, Downloader propose de supprimer le fichier : choisis **Supprimer** pour libérer de la place.
+
+<sub>Si le code ne marche pas, tape l'adresse complète à la place : `https://github.com/Lululebgdlanight/moko-tv-releases/releases/latest/download/moko-tv.apk`</sub>
 
 ## 4. Première ouverture
 
