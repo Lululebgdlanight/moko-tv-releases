@@ -1,9 +1,14 @@
-# Moko TV : installation sur Fire TV
+# Moko TV : installation
 
-Moko TV est un lecteur IPTV (abonnement « Xtream ») pour Fire TV : films, séries et chaînes en direct, avec reprise de lecture, « Ma liste » et notes.
+Moko TV est un lecteur IPTV (abonnement « Xtream ») pour **Fire TV** et **Windows** : films, séries et chaînes en direct, avec reprise de lecture, « Ma liste » et notes.
+
+**Page de téléchargement : https://lululebgdlanight.github.io/moko-tv-releases/**
+
+- [Fire TV](#1-autoriser-linstallation-une-seule-fois) : étapes 1 à 4 ci-dessous.
+- [Windows](#windows) : en bas de cette page.
 
 **Ce qu'il te faut :**
-- une Fire TV (Stick, Stick 4K, Cube…) ;
+- une Fire TV (Stick, Stick 4K, Cube…) ou un PC Windows 10 / 11 ;
 - tes identifiants IPTV, donnés par ton fournisseur : **adresse du serveur** (exemple : `http://exemple.com:8080`), **nom d'utilisateur** et **mot de passe**.
 
 L'appli ne contient aucun compte : chacun met le sien.
@@ -54,6 +59,19 @@ Tu n'as jamais besoin de réinstaller depuis Downloader.
 
 ---
 
+## Windows
+
+1. Sur la [page de téléchargement](https://lululebgdlanight.github.io/moko-tv-releases/), clique sur **Télécharger pour Windows** (environ 130 Mo).
+2. Ouvre le fichier téléchargé. Si Windows affiche **« Windows a protégé votre ordinateur »** : clique sur **Informations complémentaires**, puis **Exécuter quand même** (l'appli n'est pas vendue en magasin, Windows ne la connaît pas).
+3. L'installation se fait toute seule, sans droits administrateur. **Moko TV** apparaît sur le Bureau et dans le menu Démarrer.
+4. Ouvre-le et entre ton serveur, ton nom d'utilisateur et ton mot de passe.
+
+**Utilisation :** souris, ou flèches + Entrée. **Échap** revient en arrière. Pendant un film, une série ou un match, l'image passe en plein écran : **Échap** pour revenir en fenêtre (un 2e Échap quitte le lecteur), **Espace** pour la pause, **← →** pour reculer ou avancer, **↑ ↓** pour le volume, **F** ou double-clic pour le plein écran.
+
+**Mises à jour :** automatiques, comme sur la Fire TV. Quand une nouvelle version est prête, l'accueil propose **Installer** : Moko TV se ferme, s'installe et se rouvre.
+
+---
+
 ## En cas de souci
 
 | Problème | Solution |
@@ -62,4 +80,5 @@ Tu n'as jamais besoin de réinstaller depuis Downloader.
 | Catalogue vide | Attends la fin du chargement (bandeau en bas à droite), ou appuie sur **↻** en haut à droite. |
 | Downloader refuse d'installer | Refais l'étape 2 (autorisation de Downloader). |
 | « Application non installée » lors d'une mise à jour | Préviens-moi : ne désinstalle pas l'appli, sinon ta liste est perdue. |
+| Windows : « Moteur vidéo introuvable » | Réinstalle Moko TV depuis la page de téléchargement. |
 | Une vidéo ne se lance pas | Essaie une autre version (qualité) sur la fiche : certaines sources du fournisseur sont parfois hors service. |
