@@ -1,8 +1,8 @@
 {
-    "versionCode":  1,
-    "versionName":  "1.0.0",
-    "notes":  "Première version de Moko TV pour Windows",
-    "msi":  "https://github.com/Lululebgdlanight/moko-tv-releases/releases/download/windows-v1.0.0/MokoTV-Windows-1.0.0.msi",
-    "sha256":  "a0faa4bcc2c97918b9f88c70ab12a3541cdae23339595ed4968b263ed2746205",
+    "versionCode":  2,
+    "versionName":  "1.0.1",
+    "notes":  "Un bouton « ← Retour » en haut à gauche sur toutes les pages\nÀ la fin de l\u0027installation, Moko TV s\u0027ouvre et confirme qu\u0027il est bien installé\nMoko TV ne s\u0027ouvre plus en double",
+    "msi":  "https://github.com/Lululebgdlanight/moko-tv-releases/releases/download/windows-v1.0.1/MokoTV-Windows-1.0.1.msi",
+    "sha256":  "a9ca874bdb493a4313819ab053f2a9e0d762bac4584c34d029da315ece76daf8",
     "sizeMb":  130
 }
