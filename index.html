@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moko TV · Télécharger</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg:#03203D; --surface:#0A2E52; --high:#15406B; --accent:#639CC5; --pep:#EB2F33; --pep-text:#FF5A5F; --text:#F2F6FA; --dim:#9DB5CC; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:44px; margin:0 0 6px; letter-spacing:.5px; }
+  h1 .moko { color:var(--pep); }
+  .lead { color:var(--dim); margin:0 0 36px; font-size:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:20px; }
+  .card { background:var(--surface); border-radius:16px; padding:28px; display:flex; flex-direction:column; }
+  .card h2 { margin:0 0 4px; font-size:26px; }
+  .tag { color:var(--dim); margin:0 0 20px; }
+  .code { font-size:44px; font-weight:700; letter-spacing:4px; background:var(--high); border-radius:12px; padding:10px 18px; display:inline-block; margin:6px 0 4px; }
+  .btn { display:inline-block; background:var(--pep); color:#fff; text-decoration:none; font-weight:600; font-size:18px; padding:14px 22px; border-radius:12px; text-align:center; }
+  .btn:hover, .btn:focus-visible { background:#ff4448; outline:3px solid var(--accent); outline-offset:2px; }
+  .btn[aria-disabled="true"] { background:var(--high); color:var(--dim); pointer-events:none; }
+  .meta { color:var(--dim); font-size:14px; margin:8px 0 0; }
+  ol { padding-left:20px; margin:18px 0 0; }
+  li { margin:6px 0; }
+  .note { background:var(--high); border-radius:10px; padding:12px 14px; margin-top:18px; font-size:14px; color:var(--dim); }
+  .note b { color:var(--text); }
+  footer { color:var(--dim); font-size:14px; margin-top:36px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1><span class="moko">MOKO</span> TV</h1>
+  <p class="lead">Films, séries et chaînes en direct avec ton abonnement IPTV. Choisis ton appareil.</p>
+
+  <div class="grid">
+    <section class="card" aria-labelledby="firetv">
+      <h2 id="firetv">Fire TV</h2>
+      <p class="tag">Fire TV Stick, Stick 4K, Cube</p>
+      <p style="margin:0">Dans l'appli <b>Downloader</b>, tape le code :</p>
+      <div class="code">1619458</div>
+      <ol>
+        <li>Une seule fois : autorise Downloader à installer des applis (<b>Paramètres ▸ Ma Fire TV ▸ Options pour les développeurs</b>).</li>
+        <li>Tape le code, <b>Go</b>, puis <b>Installer</b>.</li>
+        <li>Ouvre Moko TV et entre tes identifiants IPTV.</li>
+      </ol>
+      <p class="meta"><a href="https://github.com/Lululebgdlanight/moko-tv-releases#readme">Guide détaillé, étape par étape</a></p>
+    </section>
+
+    <section class="card" aria-labelledby="windows">
+      <h2 id="windows">Windows</h2>
+      <p class="tag">Windows 10 et 11, 64 bits</p>
+      <a id="dl" class="btn" href="https://github.com/Lululebgdlanight/moko-tv-releases/releases" aria-disabled="false">Télécharger pour Windows</a>
+      <p class="meta" id="dlmeta">Installeur .msi</p>
+      <ol>
+        <li>Ouvre le fichier téléchargé.</li>
+        <li>Si Windows affiche « Windows a protégé votre ordinateur » : <b>Informations complémentaires</b>, puis <b>Exécuter quand même</b>.</li>
+        <li>Moko TV s'installe (sans droits administrateur) et se retrouve sur le Bureau.</li>
+        <li>Ouvre-le et entre tes identifiants IPTV.</li>
+      </ol>
+      <div class="note"><b>Pendant un film :</b> plein écran automatique. <b>Échap</b> pour en sortir, <b>Espace</b> pour la pause, flèches pour avancer ou reculer.</div>
+    </section>
+  </div>
+
+  <footer>
+    Les mises à jour sont automatiques : l'appli propose « Installer » quand une nouvelle version sort.<br>
+    L'appli ne contient aucun compte : chacun utilise son propre abonnement IPTV.
+  </footer>
+</main>
+<script>
+  // Lien direct vers la dernière version Windows (windows.json, mis à jour à chaque publication).
+  fetch("windows.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(w => {
+    if (!w) return;
+    document.getElementById("dl").href = w.msi;
+    document.getElementById("dlmeta").textContent = "Version " + w.versionName + (w.sizeMb ? " · " + w.sizeMb + " Mo" : "") + " · installeur .msi";
+  }).catch(() => {});
+</script>
+</body>
+</html>
