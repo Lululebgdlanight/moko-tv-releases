@@ -1,0 +1,8 @@
+{
+    "versionCode":  1,
+    "versionName":  "1.0.0",
+    "notes":  "Première version de Moko TV pour Windows",
+    "msi":  "https://github.com/Lululebgdlanight/moko-tv-releases/releases/download/windows-v1.0.0/MokoTV-Windows-1.0.0.msi",
+    "sha256":  "a0faa4bcc2c97918b9f88c70ab12a3541cdae23339595ed4968b263ed2746205",
+    "sizeMb":  130
+}
