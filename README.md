@@ -63,10 +63,10 @@ Tu n'as jamais besoin de réinstaller depuis Downloader.
 
 1. Sur la [page de téléchargement](https://lululebgdlanight.github.io/moko-tv-releases/), clique sur **Télécharger pour Windows** (environ 130 Mo).
 2. Ouvre le fichier téléchargé. Si Windows affiche **« Windows a protégé votre ordinateur »** : clique sur **Informations complémentaires**, puis **Exécuter quand même** (l'appli n'est pas vendue en magasin, Windows ne la connaît pas).
-3. L'installation se fait toute seule, sans droits administrateur. **Moko TV** apparaît sur le Bureau et dans le menu Démarrer.
-4. Ouvre-le et entre ton serveur, ton nom d'utilisateur et ton mot de passe.
+3. L'installation se fait toute seule, sans droits administrateur. À la fin, Moko TV s'ouvre et affiche **« Moko TV est bien installé »**. Il est ensuite sur le Bureau (**MokoTV**) et dans le menu Démarrer.
+4. Entre ton serveur, ton nom d'utilisateur et ton mot de passe.
 
-**Utilisation :** souris, ou flèches + Entrée. **Échap** revient en arrière. Pendant un film, une série ou un match, l'image passe en plein écran : **Échap** pour revenir en fenêtre (un 2e Échap quitte le lecteur), **Espace** pour la pause, **← →** pour reculer ou avancer, **↑ ↓** pour le volume, **F** ou double-clic pour le plein écran.
+**Utilisation :** souris, ou flèches + Entrée. Le bouton **← Retour** en haut à gauche (ou **Échap**) revient en arrière. Pendant un film, une série ou un match, l'image passe en plein écran : **Échap** pour revenir en fenêtre (un 2e Échap quitte le lecteur), **Espace** pour la pause, **← →** pour reculer ou avancer, **↑ ↓** pour le volume, **F** ou double-clic pour le plein écran.
 
 **Mises à jour :** automatiques, comme sur la Fire TV. Quand une nouvelle version est prête, l'accueil propose **Installer** : Moko TV se ferme, s'installe et se rouvre.
 
