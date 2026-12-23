@@ -1,8 +1,8 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.0.2",
-    "notes":  "Les films et les chaînes sont beaucoup plus fluides, même en 4K\nUn écran de chargement Moko s\u0027affiche pendant que la vidéo démarre",
-    "msi":  "https://github.com/Lululebgdlanight/moko-tv-releases/releases/download/windows-v1.0.2/MokoTV-Windows-1.0.2.msi",
-    "sha256":  "8e1f71f5bb09b3915fdc4ef9eca61f5873e620a1987838973c8b6f77dca8210c",
+    "versionCode":  4,
+    "versionName":  "1.0.3",
+    "notes":  "Le plein écran reste en place quand on utilise un deuxième écran\nLes commandes du lecteur restent à la bonne taille quand on déplace ou redimensionne la fenêtre",
+    "msi":  "https://github.com/Lululebgdlanight/moko-tv-releases/releases/download/windows-v1.0.3/MokoTV-Windows-1.0.3.msi",
+    "sha256":  "56dc5c9eb6769dc213442fe6ed332ff5ffee57b054930b53430d290f703f73b3",
     "sizeMb":  130
 }
